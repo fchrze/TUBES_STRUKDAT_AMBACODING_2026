@@ -1,5 +1,5 @@
 #include <iostream>
-#include "headerBaru.h"
+#include "TUBES.h"
 using namespace std;
 
 // NAMPILIN PESAN DAN BACA INPUT BIAR TETEP AMAN //
@@ -184,9 +184,9 @@ void menuLaporan(ListAsprak L, adrBST root) {
 }
 
 void infoBST(adrBST root) {
-    cout << "\n\n=== INFORMASI POHON BST ===\n\n";
+    cout << "\n\n=== INFORMASI SHIFT DAN KODE ===\n\n";
     if (root == nullptr) {
-        cout << "BST kosong\n";
+        cout << "SHIFT kosong\n";
     } else {
         cout << "Pre-order  : ";
         preOrder(root);
@@ -222,7 +222,7 @@ int main()
         cout << "|   2 > Kelola jadwal (shift)\n";
         cout << "|   3 > Penempatan ASPRAK\n";
         cout << "|   4 > Laporan\n";
-        cout << "|   5 > Info BST\n";
+        cout << "|   5 > Info Shift\n";
         cout << "|   0 > Exit\n";
         cout << "|-----------------------------------------------|\n";
         inputPilihan = bacaAngka("|     > ");
@@ -245,7 +245,8 @@ int main()
         } else if (inputPilihan != 0) {
             cout << "\n| ! Pilihan menu tidak tersedia\n\n\n";
         }
-    } while (inputPilihan != 0);
+    }
+    while (inputPilihan != 0);
 
     return 0;
 }
